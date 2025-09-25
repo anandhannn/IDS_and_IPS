@@ -1,0 +1,194 @@
+           
+                   Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS)
+
+1. Introduction
+
+  Modern networks face a growing number of security threats such as malware, unauthorized access, and hacking attempts. To safeguard digital assets, organizations implement Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS).
+
+  IDS: Monitors systems for suspicious activity and sends alerts.
+
+  IPS: Monitors and actively blocks malicious activity in real-time.
+
+  These systems form an essential part of layered cybersecurity defenses.
+
+
+
+
+2. Intrusion Detection System (IDS)
+
+   An IDS is a tool or software that continuously monitors network traffic or host activity for suspicious patterns, policy violations, or known attack signatures and generates alerts for administrators.
+
+
+
+Types of IDS
+
+ Network-based IDS (NIDS)
+
+ Monitors traffic across network segments.
+
+ Examples: Snort, Suricata.
+
+
+Host-based IDS (HIDS)
+
+ Monitors activity on a specific host or server.
+
+ Tracks file integrity, system logs, and system calls.
+
+ Examples: OSSEC, Tripwire.
+
+
+
+Detection Techniques
+
+ Signature-Based Detection
+
+ Compares activity against a database of known attack patterns.
+
+ Effective for known threats but cannot detect new or unknown attacks.
+
+
+
+Anomaly-Based Detection
+
+ Monitors deviations from established baseline behavior.
+
+ Can detect new attacks but may produce false positives.
+
+
+
+Working of IDS
+
+ Monitors network or host activity.
+
+ Compares patterns using signature or anomaly methods.
+
+ Generates alerts or logs for suspicious activity.
+
+
+
+Advantages
+
+ Provides alerts and logs for potential security incidents.
+
+ Supports forensic analysis and incident investigation.
+
+ Can be deployed on networks or individual hosts.
+
+
+
+Limitations
+
+ Cannot block attacks automatically.
+
+ May generate false positives.
+
+ Only reactive, not proactive.
+
+
+
+3. Intrusion Prevention System (IPS)
+
+Definition
+
+An IPS is an active security system that monitors traffic and prevents attacks by blocking malicious packets or connections in real-time.
+
+
+
+Types of IPS
+
+Network-based IPS (NIPS)
+
+ Placed inline with network traffic to actively prevent attacks.
+
+
+Host-based IPS (HIPS)
+
+ Installed on endpoints to protect against malware, exploits, and unauthorized access.
+
+
+
+Detection Techniques
+
+ Signature-based detection for known attacks.
+
+ Anomaly-based detection for unknown attacks.
+
+
+
+Working of IPS
+
+ Monitors network traffic inline.
+
+ Identifies malicious activity using detection techniques.
+
+ Takes action to prevent attacks:
+
+ Drops malicious packets.
+
+ Blocks attacker IP or session.
+
+ Logs events and notifies administrators.
+
+
+
+Advantages
+
+ Actively prevents attacks in real-time.
+
+ Reduces risk of data breaches.
+
+ Can automate network security responses.
+
+
+
+Limitations
+
+ Misconfiguration can block legitimate traffic.
+
+ May introduce slight latency.
+
+ Requires careful tuning to minimize false positives.
+
+
+
+4. Roles and Importance in Cybersecurity
+
+ Threat Awareness and Visibility
+
+ IDS/IPS systems give administrators a clear view of attempted attacks and vulnerabilities in the network.
+
+ Proactive and Reactive Security
+
+ IDS provides reactive monitoring and forensic support.
+
+ IPS provides proactive defense by stopping attacks before damage occurs.
+
+
+
+Layered Defense
+
+ Using IDS and IPS together enhances defense-in-depth, combining alerting with prevention.
+
+ Compliance and Audit Support
+
+ Many regulatory standards (e.g., PCI-DSS, HIPAA) require network monitoring and protection provided by IDS/IPS.
+
+
+
+5. Examples of IDS/IPS Tools
+
+ IDS: Snort, Suricata, OSSEC, Bro/Zeek
+
+ IPS: Cisco Firepower, Snort inline mode, Palo Alto Threat Prevention
+
+
+6. Conclusion
+
+ IDS and IPS are critical components of modern network security.
+
+ IDS provides monitoring and alerts, supporting incident analysis.
+
+ IPS actively prevents attacks, enhancing real-time protection.
+
+ Combining both creates a comprehensive cybersecurity strategy for organizations.
